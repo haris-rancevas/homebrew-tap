@@ -5,21 +5,21 @@
 class Tie < Formula
   desc "Mouse-friendly terminal IDE for macOS"
   homepage "https://github.com/haris-rancevas/tie"
-  version "1.3.4"
+  version "1.3.5"
   license "GPL-3.0-only"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/haris-rancevas/tie/releases/download/v1.3.4/tie_Darwin_x86_64.tar.gz"
-    sha256 "003da27f853ebae27e096b95a6cd9a023c134730fdf91d4862598bd5a664c160"
+    url "https://github.com/haris-rancevas/tie/releases/download/v1.3.5/tie_Darwin_x86_64.tar.gz"
+    sha256 "289d53936f4c480c4b3afe1142d2a9a48c28b8139112480f38946043e9406d70"
 
     define_method(:install) do
       bin.install "tie"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/haris-rancevas/tie/releases/download/v1.3.4/tie_Darwin_arm64.tar.gz"
-    sha256 "665879d1350aa8e245131837a9c84ae3286a04c41e4b4efa02df6815c61bbb49"
+    url "https://github.com/haris-rancevas/tie/releases/download/v1.3.5/tie_Darwin_arm64.tar.gz"
+    sha256 "783330de0671de54d2a8ab36d63093f0b45823876b5edee375a9e388925acb55"
 
     define_method(:install) do
       bin.install "tie"
