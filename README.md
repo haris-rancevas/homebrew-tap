@@ -1,9 +1,9 @@
 # homebrew-tap
 
-Homebrew formulae for [tie](https://github.com/haris-rancevas/tie), a mouse-friendly terminal IDE for macOS.
+[tie](https://github.com/sandcurl/tie) has moved to [sandcurl/homebrew-tap](https://github.com/sandcurl/homebrew-tap). Install it from there:
 
 ```sh
-brew install haris-rancevas/tap/tie
+brew install sandcurl/tap/tie
 ```
 
-Update with `brew upgrade tie`. The formula is updated automatically on every tie release.
+Already installed tie from this tap? You don't need to do anything. It still gets every release, so `brew upgrade tie` keeps working.
